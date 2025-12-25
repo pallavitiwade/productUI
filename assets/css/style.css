@@ -1,0 +1,19 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+.card{
+	width:299px;
+}
+
+.card img{
+	width:160px;
+	height:190px;
+	object-fit:contain;
+}
+.card-footer button{
+	width:160px;
+	border-radius:5px;
+}
